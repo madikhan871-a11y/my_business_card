@@ -1,3 +1,7 @@
+
+<img width="702" height="1600" alt="WhatsApp Image 2026-07-24 at 11 27 45 AM (1)" src="https://github.com/user-attachments/assets/5d6c5641-25e5-461d-81ce-376696d0dafd" />
+
+
 <img width="702" height="1600" alt="WhatsApp Image 2026-07-24 at 11 27 45 AM" src="https://github.com/user-attachments/assets/a9188b9a-cc57-4d97-8482-28f7ac526b6b" />
 
 # my_busines_card
